@@ -1,0 +1,267 @@
+list API yang lu bisa pake dulu:
+
+di gw semua body make json ya, terus setiap kali request nanti lu mesti kirim header "authorization"
+nah karena kita development, buat jaga2 misal lu mo akses kek controller mesti pake akses superadmin atau admin, nah biar enak debug/pas develop, lu kirim aja header "dev_chronome" nanti isian header dev_chronome ini itu lu kasih "yes" aja
+
+- regis user initial send code:
+    >localhost:3000/user/registration/number-check  POST
+    > body :
+    {
+        "phoneNumber" : "6282111189632"
+    }
+
+ plusnya jangan dimasukin, langsung aja lu kirim code sama nomornya...kalo gak kekirim salah user input, biarin aja gausah difilter/sanitize dkk gt2 lagi
+
+
+
+- admin send whatsapp invitation code:
+    > localhost:3000/user/admin/users/send-wa-code
+    > body :
+{
+    "phoneNumber" : "6282111189632"
+}
+
+
+
+ - API regis user setelah dapat confirmation code 
+ > localhost:3000/user/registration/user-reg POST
+ > body:
+    {
+        "userFullName": "hansrenee2",
+    "phoneNumber": "62821111896322",
+    "passwordRegister": "tendensius",
+    "invitationCode": "oyo2",
+    "email": "hansrenee@live.com"
+}
+
+- API login normal user POST
+    > localhost:3000/user/login 
+    > body:
+        {
+    "phoneNumber": "6282111189632",
+    "password": "tendensius"
+}
+
+-API Buat admin get list (keknya di FE lu itu mestinya buat nanti di admin yah?)
+> localhost:3000/user/admin/users/getList
+> body :
+    kosong kawan2
+
+
+- API buat admin liat user temp atau yang perlu dikirim invitationnya
+ > localhost:3000/admin/users/temp/getList
+ > body :
+    kosong kawan2
+
+
+- get phone prefix:
+ >localhost:3030/user/phone-prefix
+ > GET requestnya body kosong
+
+
+- reset password by user self
+    >localhost:3030/user/forgot-password
+    > POST bodynya:
+    {
+        "phoneNumber" : xxxxxxxxx
+    }
+
+
+- listing user jadi (admin)
+localhost:3737/user/admin/users/getList?page=1&limit=2
+    >POST yah, bodynya gak ada
+    > query param ada pagination...page = lu mo page berapa, limitnya lu mo kasih di limit berapa...default pertama2 kasih page=1
+
+
+- listing user temp (admin)
+localhost:3737/user/admin/users/temp/getList?page=1&limit=2
+    > post, body tidak ada
+    > query param ada pagination...page = lu mo page berapa, limitnya lu mo kasih di limit berapa...default pertama2 kasih page=1
+
+- edit admin (superadmin) sekarang cuma bisa kasih role sama active inactive
+/user/admin/edit-admin
+    > post 
+    bodynya:
+{
+    "userId" : 5,
+    "roleId" : 777,
+    "isActive" : 1
+}
+
+
+- list admin (superadmin)
+user/superadmin/admin-list?page=1&limit=2
+    > post, body tidak ada
+    > query param ada pagination...page = lu mo page berapa, limitnya lu mo kasih di limit berapa...default pertama2 kasih page=1
+
+
+
+
+// bagian fiat
+
+- tampil request list fiat/deposit
+localhost:3737/fiat/getRequestList
+    >post
+
+- liat detail request deposit/withdraw fiat
+localhost:3737/fiat/request/getDetail
+    >post
+
+- ambil company bank
+localhost:3737/fiat/getBank
+    >post
+
+
+- ambil bank user list
+localhost:3737/fiat/getUserBank
+    >post
+
+- tambah user bank (ini edit belum dah ngantuk nyusul)
+localhost:3737/fiat/addUserBank
+    >post
+
+- tambah request deposit:
+localhost:3737/fiat/request/deposit/add
+    >post
+
+- tambah request withdraw:
+localhost:3737/fiat/request/withdraw/add
+    >post
+
+- buat upoload disini deposit form data ya .nama form data filenya harus "file"
+localhost:3737/fiat/request/deposit/uploadTranscript
+    > post form data ya gambarnya
+
+- approve deposit
+fiat/request/deposit/approve
+
+
+- approve withdraw
+fiat/request/withdraw/approve
+
+
+- reject deposit:
+fiat/request/deposit/reject
+
+-withdraw reject:
+fiat/request/withdraw/reject
+
+- liat wallet dia berapa
+fiat/balance/getWalletBalance
+
+- add user bank
+fiat/addUserBank 
+POST
+
+- edit user dari si bank
+fiat/editUserBank
+POST
+
+- delete user bank
+fiat/deleteUserBank
+
+
+- add company bank
+fiat/addCompanyBank
+
+- edit company bank (gak bisa edit id)
+fiat/editCompanyBank
+
+
+
+
+-- bagian trading
+
+-mulai buy atau sell (trading)
+POST trade/commit-exchange
+bodynya (nanti lu adjust tergantung UI lu)
+{
+    coinId: string; // butuh ini juga berarti dari fe
+    coinCode: string; // opsional
+    coinNominalExchange: number;
+    fiatCurrentcyCheckoutTime: number; // di konversi dari nominal exchange (FIAT dalem IDR)
+    tradeType: string; // SELL / BUY 
+}
+
+
+
+- list transaksi trading
+POST trade/exchange-list
+bodynya gak ada
+
+
+- ambil wallet crypto
+POST trade/coinwallet/getBalances
+body gak ada
+
+- liat cashflow wallet crypto detail:
+POST trade/coinwallet/getBalanceDetail
+body: {
+    cryptoWalletId: string;
+}
+
+
+tambahan:
+
+- add admin user bank:
+
+admin/addUserBank -POST
+body kirim {
+        bankName: string;
+    accountNumber: string;
+    holderName: string;
+    isActive?: number;
+    userId?: number; // untuk admin mesti ada ini kalo dari admin
+}
+
+
+- edit bank -POST
+fiat/admin/editUserBank
+body kirim{
+    userBankAccountId: string;
+    bankName: string;
+    accountNumber: string;
+    holderName: string;
+    isActive: number;
+}
+
+
+- delete bank -POST
+fiat/admin/deleteUserBank
+json {
+    userBankAccountId: string;
+}
+
+
+- adjustment coin wallet POST
+trade/update-wallet-balance
+
+
+- get user wallets admin by user id
+trade/wallet-user-list POST
+json {
+    userId: number;
+}
+json {
+    cryptoWalletId: string;
+    userId: number;
+    adjustment: number; // bisa negatif
+    adminNotes: string;
+}
+
+- keknya nanti bikin profile listingnya gimana tergantung FE nya dulu
+
+- listing user wallet:
+trade/wallet-user-list POST 
+json {
+    userId: number;
+}
+
+
+- liat detail (kalo emang mo pake lagi detailnya)
+
+trade/user-wallet-balancedetail POST
+
+json {
+    cryptoWalletId: string;
+}

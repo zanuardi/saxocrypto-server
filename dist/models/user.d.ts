@@ -1,0 +1,31 @@
+import { Roles } from "./roles";
+import { Session } from "./session";
+import { UserFiatWallet } from "./user_fiat_wallet";
+import { CryptoWallet } from "./crypto_wallet";
+import { BankAccountUser } from "./bank_account_user";
+export declare class User {
+    userId: number;
+    userNumber: string;
+    fullName: string;
+    phoneNumber: string;
+    email: string;
+    roleId: number;
+    password: string;
+    keyCode: string;
+    registeredCode: string;
+    isActive: number;
+    handledBy: string;
+    adminNotes: string;
+    createdDate: Date;
+    createdBy: string;
+    modifiedDate: Date;
+    modifiedBy: string;
+    roles: Roles;
+    userSession: Session;
+    userFiatWallet: UserFiatWallet;
+    userFiatWallets: UserFiatWallet[];
+    cryptoWallet: CryptoWallet;
+    cryptoWallets: CryptoWallet[];
+    bankAccountUser: BankAccountUser;
+    bankAccountUsers: BankAccountUser[];
+}

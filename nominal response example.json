@@ -1,0 +1,23 @@
+{
+    "status": {
+        "timestamp": "2024-11-28T17:58:34.923Z",
+        "error_code": 0,
+        "error_message": null,
+        "elapsed": 16,
+        "credit_count": 1,
+        "notice": null
+    },
+    "data": {
+        "id": 1027,
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "amount": 1.75,
+        "last_updated": "2024-11-28T17:57:00.000Z",
+        "quote": {
+            "IDR": {
+                "price": 98713740.28025545,
+                "last_updated": "2024-11-28T17:57:04.000Z"
+            }
+        }
+    }
+}

@@ -1,0 +1,33 @@
+import { FiatService } from "src/services/fiat.service";
+import { BankAccountCompanyValidator, BankAccountUserDeleteValidator, BankAccountUserEditValidator, BankAccountUserNewValidator, FiatBalanceDetail, FiatDepositApproveValidator, FiatDepositRejectValidator, FiatDepositRequestValidator, FiatRequestDetailValidator, FiatWalletAdjustmentValidator, FiatWalletTransactionDetailValidator, FiatWithdrawApproveValidator, FiatWithdrawRejectValidator, FiatWithdrawRequestValidator, MasterBankFilterValidator } from "src/validators/fiat.validator";
+export declare class FiatController {
+    private readonly fiatService;
+    constructor(fiatService: FiatService);
+    getFiatWalletByUser(req: any): Promise<import("src/helpers/response.helper").Response>;
+    adjustWalletBalance(req: any, body: FiatWalletAdjustmentValidator): Promise<import("src/helpers/response.helper").Response>;
+    getFiatRequestList(req: any): Promise<import("src/helpers/response.helper").Response>;
+    getFiatWalletDetail(req: any, body: FiatWalletTransactionDetailValidator): Promise<import("src/helpers/response.helper").Response>;
+    getFiatRequestDetail(req: any, body: FiatRequestDetailValidator): Promise<import("src/helpers/response.helper").Response>;
+    getCompanyBank(): Promise<import("src/helpers/response.helper").Response>;
+    getCompanyBankForm(): Promise<import("src/helpers/response.helper").Response>;
+    getUserBank(req: any): Promise<import("src/helpers/response.helper").Response>;
+    getMasterBank(req: any, filter?: MasterBankFilterValidator): Promise<import("src/helpers/response.helper").Response>;
+    addUserBank(req: any, body: BankAccountUserNewValidator): Promise<import("src/helpers/response.helper").Response>;
+    editUserBank(req: any, body: BankAccountUserEditValidator): Promise<import("src/helpers/response.helper").Response>;
+    deleteUserBank(req: any, body: BankAccountUserDeleteValidator): Promise<import("src/helpers/response.helper").Response>;
+    depositFiat(req: any, body: FiatDepositRequestValidator): Promise<import("src/helpers/response.helper").Response>;
+    withdrawFiat(req: any, body: FiatWithdrawRequestValidator): Promise<import("src/helpers/response.helper").Response>;
+    uploadReceipt(file: Express.Multer.File): Promise<import("src/helpers/response.helper").Response>;
+    addCompanyBankMaster(req: any, body: BankAccountCompanyValidator): Promise<import("src/helpers/response.helper").Response>;
+    getUserBankListing(req: any): Promise<import("src/helpers/response.helper").Response>;
+    addUserBankByAdmin(req: any, body: BankAccountUserNewValidator): Promise<import("src/helpers/response.helper").Response>;
+    editUserBankByAdmin(req: any, body: BankAccountUserEditValidator): Promise<import("src/helpers/response.helper").Response>;
+    deleteUserBankByAdmin(req: any, body: BankAccountUserDeleteValidator): Promise<import("src/helpers/response.helper").Response>;
+    editCompanyBank(req: any, body: BankAccountCompanyValidator): Promise<import("src/helpers/response.helper").Response>;
+    userFiatBalanceList(req: any): Promise<import("src/helpers/response.helper").Response>;
+    userFiatBalanceDetail(req: any, body: FiatBalanceDetail): Promise<import("src/helpers/response.helper").Response>;
+    approveWithdraw(req: any, body: FiatWithdrawApproveValidator): Promise<import("src/helpers/response.helper").Response>;
+    approveDeposit(req: any, body: FiatDepositApproveValidator): Promise<import("src/helpers/response.helper").Response>;
+    rejectDeposit(req: any, body: FiatDepositRejectValidator): Promise<import("src/helpers/response.helper").Response>;
+    rejectWithdraw(req: any, body: FiatWithdrawRejectValidator): Promise<import("src/helpers/response.helper").Response>;
+}

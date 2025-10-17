@@ -1,0 +1,577 @@
+[
+    {
+        "name": "BANK BRI",
+        "code": "002",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MANDIRI",
+        "code": "008",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BNI",
+        "code": "009",
+        "type": "bank"
+    },
+    {
+        "name": "BANK DANAMON",
+        "code": "011",
+        "type": "bank"
+    },
+    {
+        "name": "BANK PERMATA",
+        "code": "013",
+        "type": "bank"
+    },
+    {
+        "name": "BANK PERMATA SYARIAH",
+        "code": "013",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BCA",
+        "code": "014",
+        "type": "bank"
+    },
+    {
+        "name": "BLL MAYBANK",
+        "code": "016",
+        "type": "bank"
+    },
+    {
+        "name": "MAYBANK SYARIAH",
+        "code": "016",
+        "type": "bank"
+    },
+    {
+        "name": "BANK PANIN",
+        "code": "019",
+        "type": "bank"
+    },
+    {
+        "name": "CIMB NIAGA",
+        "code": "022",
+        "type": "bank"
+    },
+    {
+        "name": "BANK UOB INDONESIA",
+        "code": "023",
+        "type": "bank"
+    },
+    {
+        "name": "BANK OCBC NISP",
+        "code": "028",
+        "type": "bank"
+    },
+    {
+        "name": "CITIBANK",
+        "code": "031",
+        "type": "bank"
+    },
+    {
+        "name": "BANK WINDU KENTJANA INTERNATIONAL",
+        "code": "036",
+        "type": "bank"
+    },
+    {
+        "name": "BANK ARTHA GRAHA",
+        "code": "037",
+        "type": "bank"
+    },
+    {
+        "name": "BANK TOKYO MITSUBISHI UFJ",
+        "code": "042",
+        "type": "bank"
+    },
+    {
+        "name": "BANK DBS",
+        "code": "046",
+        "type": "bank"
+    },
+    {
+        "name": "STANDART CHARTERED",
+        "code": "050",
+        "type": "bank"
+    },
+    {
+        "name": "BANK CAPITAL",
+        "code": "054",
+        "type": "bank"
+    },
+    {
+        "name": "ANZ INDONESIA",
+        "code": "061",
+        "type": "bank"
+    },
+    {
+        "name": "BANK OF CHINA",
+        "code": "069",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BUMI ARTA",
+        "code": "076",
+        "type": "bank"
+    },
+    {
+        "name": "BANK HSBC",
+        "code": "087",
+        "type": "bank"
+    },
+    {
+        "name": "BANK ANTARDAERAH",
+        "code": "088",
+        "type": "bank"
+    },
+    {
+        "name": "BANK RABOBANK",
+        "code": "089",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JTRUST INDONESIA",
+        "code": "095",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MAYAPADA",
+        "code": "097",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JAWA BARAT",
+        "code": "110",
+        "type": "bank"
+    },
+    {
+        "name": "BANK DKI",
+        "code": "111",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BPD DIY",
+        "code": "112",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JATENG",
+        "code": "113",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JATIM",
+        "code": "114",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JAMBI",
+        "code": "115",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JAMBI SYARIAH",
+        "code": "115",
+        "type": "bank"
+    },
+    {
+        "name": "BANK ACEH",
+        "code": "116",
+        "type": "bank"
+    },
+    {
+        "name": "BANK ACEH SYARIAH",
+        "code": "116",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SUMUT",
+        "code": "117",
+        "type": "bank"
+    },
+    {
+        "name": "BANK NAGARI",
+        "code": "118",
+        "type": "bank"
+    },
+    {
+        "name": "BANK RIAU",
+        "code": "119",
+        "type": "bank"
+    },
+    {
+        "name": "BANK RIAU SYARIAH",
+        "code": "119",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SUMSEL BABEL",
+        "code": "120",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SUMSEL BABEL SYARIAH",
+        "code": "120",
+        "type": "bank"
+    },
+    {
+        "name": "BANK LAMPUNG",
+        "code": "121",
+        "type": "bank"
+    },
+    {
+        "name": "BANK KALSEL",
+        "code": "122",
+        "type": "bank"
+    },
+    {
+        "name": "BANK KALBAR",
+        "code": "123",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BPD KALTIM",
+        "code": "124",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BPD KALTIM",
+        "code": "125",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SULSELBAR",
+        "code": "126",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SULUT",
+        "code": "127",
+        "type": "bank"
+    },
+    {
+        "name": "BANK NTB",
+        "code": "128",
+        "type": "bank"
+    },
+    {
+        "name": "BANK NTB SYARIAH",
+        "code": "128",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BPD BALI",
+        "code": "129",
+        "type": "bank"
+    },
+    {
+        "name": "BANK NTT",
+        "code": "130",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MALUKU",
+        "code": "131",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BPD PAPUA",
+        "code": "132",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SULTENG",
+        "code": "134",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SULTRA",
+        "code": "135",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BANTEN",
+        "code": "137",
+        "type": "bank"
+    },
+    {
+        "name": "BANK NUSANTARA PARAHYANGAN",
+        "code": "145",
+        "type": "bank"
+    },
+    {
+        "name": "BANK OF INDIA INDONESIA",
+        "code": "146",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MUAMALAT",
+        "code": "147",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MESTIKA",
+        "code": "151",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SHINHAN",
+        "code": "152",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SINARMAS",
+        "code": "153",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MASPION",
+        "code": "157",
+        "type": "bank"
+    },
+    {
+        "name": "BANK GANESHA",
+        "code": "161",
+        "type": "bank"
+    },
+    {
+        "name": "BANK ICBC",
+        "code": "164",
+        "type": "bank"
+    },
+    {
+        "name": "BANK QNB INDONESIA",
+        "code": "167",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BTN",
+        "code": "200",
+        "type": "bank"
+    },
+    {
+        "name": "BANK WOORI SAUDARA",
+        "code": "212",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BTPN",
+        "code": "213",
+        "type": "bank"
+    },
+    {
+        "name": "BANK VICTORIA SYARIAH",
+        "code": "405",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BRI SYARIAH",
+        "code": "422",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JABAR BANTEN SYARIAH",
+        "code": "425",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MEGA",
+        "code": "426",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BNI SYARIAH",
+        "code": "427",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BUKOPIN",
+        "code": "441",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SYARIAH MANDIRI",
+        "code": "451",
+        "type": "bank"
+    },
+    {
+        "name": "BANK JASA JAKARTA",
+        "code": "472",
+        "type": "bank"
+    },
+    {
+        "name": "BANK KEB HANA",
+        "code": "484",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MNC INTERNATIONAL",
+        "code": "485",
+        "type": "bank"
+    },
+    {
+        "name": "BANK YUDHA BHAKTI",
+        "code": "490",
+        "type": "bank"
+    },
+    {
+        "name": "BANK RAKYAT INDONESIA AGRONIAGA",
+        "code": "494",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SBI INDONESIA (INDOMONEX)",
+        "code": "498",
+        "type": "bank"
+    },
+    {
+        "name": "BANK ROYAL",
+        "code": "501",
+        "type": "bank"
+    },
+    {
+        "name": "BANK NATIONAL NOBU",
+        "code": "503",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MEGA SYARIAH",
+        "code": "506",
+        "type": "bank"
+    },
+    {
+        "name": "BANK INA",
+        "code": "513",
+        "type": "bank"
+    },
+    {
+        "name": "BANK PANIN SYARIAH",
+        "code": "517",
+        "type": "bank"
+    },
+    {
+        "name": "PRIMA MASTER BANK",
+        "code": "520",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SYARIAH BUKOPIN",
+        "code": "521",
+        "type": "bank"
+    },
+    {
+        "name": "BANK SAHABAT SAMPOERNA",
+        "code": "523",
+        "type": "bank"
+    },
+    {
+        "name": "BANK DINAR",
+        "code": "526",
+        "type": "bank"
+    },
+    {
+        "name": "BANK KESEJAHTERAAN EKONOMI",
+        "code": "535",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BCA SYARIAH",
+        "code": "536",
+        "type": "bank"
+    },
+    {
+        "name": "BANK ARTOS",
+        "code": "542",
+        "type": "bank"
+    },
+    {
+        "name": "BANK BTPN SYARIAH",
+        "code": "547",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MULTIARTA SENTOSA",
+        "code": "548",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MAYORA",
+        "code": "553",
+        "type": "bank"
+    },
+    {
+        "name": "BANK INDEX",
+        "code": "555",
+        "type": "bank"
+    },
+    {
+        "name": "CNB",
+        "code": "559",
+        "type": "bank"
+    },
+    {
+        "name": "BANK MANTAP",
+        "code": "564",
+        "type": "bank"
+    },
+    {
+        "name": "BANK VICTORIA INTL",
+        "code": "566",
+        "type": "bank"
+    },
+    {
+        "name": "HARDA",
+        "code": "567",
+        "type": "bank"
+    },
+    {
+        "name": "IBK",
+        "code": "945",
+        "type": "bank"
+    },
+    {
+        "name": "BANK COMMONWEALTH",
+        "code": "950",
+        "type": "bank"
+    },
+    {
+        "name": "OVO",
+        "code": "600",
+        "type": "ewallet"
+    },
+    {
+        "name": "LINKAJA",
+        "code": "601",
+        "type": "ewallet"
+    },
+    {
+        "name": "DANA",
+        "code": "602",
+        "type": "ewallet"
+    },
+    {
+        "name": "GOPAY",
+        "code": "603",
+        "type": "ewallet"
+    },
+    {
+        "name": "SHOPEE PAY",
+        "code": "604",
+        "type": "ewallet"
+    },
+    {
+        "name": "DOKU",
+        "code": "605",
+        "type": "ewallet"
+    },
+    {
+        "name": "SAKUKU",
+        "code": "606",
+        "type": "ewallet"
+    },
+    {
+        "name": "BAYARIND",
+        "code": "607",
+        "type": "ewallet"
+    }
+]
