@@ -15,7 +15,7 @@ import { WithdrawRequest } from "src/models/withdraw_request";
 import { BankAccountUser } from "src/models/bank_account_user";
 import { MasterBank } from "src/models/master_bank";
 import { User } from "src/models/user";
-
+const { toWIB } = require('../helpers/date.helper');
 
 @Injectable()
 export class FiatService {
@@ -150,7 +150,7 @@ export class FiatService {
                 obj.transactionId = d.depositId;
                 obj.amount = d.requestedAmount;
                 obj.transactionType = 'Deposit';
-                obj.date = d.modifiedDate;
+                obj.date = toWIB(d.modifiedDate);
                 obj.status = d.status;
                 data.push(obj);
             }
@@ -160,7 +160,7 @@ export class FiatService {
                 obj.transactionId = w.withdrawId;
                 obj.amount = w.fiatAmountAtRequest;
                 obj.transactionType = 'Withdraw';
-                obj.date = w.modifiedDate;
+                obj.date = toWIB(w.modifiedDate);
                 obj.status = w.status;
                 data.push(obj);
             }

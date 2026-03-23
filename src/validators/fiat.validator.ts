@@ -43,7 +43,7 @@ export class FiatRequestListDto {
     transactionId: string;
     amount: number;
     transactionType: string;
-    date: Date;
+    date: string;
     status: number;
 }
 
