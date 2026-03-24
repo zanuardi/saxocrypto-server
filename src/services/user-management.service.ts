@@ -454,13 +454,9 @@ export class UserManagementService {
 
   async generateUserId(conn: UserConnection) {
     try {
-      let countUser = await conn.db.getRepository(User).createQueryBuilder('u').orderBy('u.userId', 'DESC').getMany();
+      const lastUser = await conn.db.getRepository(User).createQueryBuilder('u').orderBy('u.userId', 'DESC').getOne();
 
-      const finalCount = countUser.length + (countUser[0].userId) + 1;
-      // const userIdGenerate = parseInt(moment().unix().toString() + (countUser++).toString()); // kedepannya pakai ini
-
-      //return userIdGenerate;
-      return finalCount;
+      return lastUser ? lastUser.userId + 1 : 1;
     } catch (error) {
       throw error;
     }
@@ -570,6 +566,7 @@ export class UserManagementService {
       const hashGenerated = await createSHA256(generateRandomPassword, userKeySalt);
 
       const newAddUser = new User();
+      newAddUser.userId = await this.generateUserId(conn);
       newAddUser.userNumber = generatedUserNo;
       newAddUser.fullName = data.userFullName;
       newAddUser.email = data.email;
